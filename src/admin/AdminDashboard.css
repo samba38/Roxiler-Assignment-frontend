@@ -1,0 +1,14 @@
+.admin {
+  padding: 20px;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+}
+
+.cards div {
+  background: white;
+  padding: 20px;
+  flex: 1;
+}
